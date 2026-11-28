@@ -6,6 +6,7 @@
     --kanbancol: #8A1919;
     --tekstbox: #AC2020;
     --buttoncol: #CF2626;
+    --hover_col: #df5353;
 }
 
 body {
@@ -40,12 +41,17 @@ body {
     font-size: 1.75rem;
     margin: 0.5rem;
 }
+p{
+    margin-top: 10px;
+    color: var(--wtekstnag);
+    margin-bottom: 50px;
+}
 
 .kanban{
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    padding: 10px;
+    padding: 10px 0;
 }
 
 .kanban_col {
@@ -97,10 +103,6 @@ hr{
     margin-bottom: 10px;
 }
 
-#zrobione {
-    margin-bottom: 20px;
-}
-
 .add_task{
     width: 100%;
     display: flex;
@@ -122,7 +124,7 @@ hr{
 }
 
 .add_task_button:hover{
-    background-color: var(--wnaglowek);
+    background-color: var(--hover_col);
     border: 1px solid var(--wtekst);
     color: var(--wtekstnag);
 }
@@ -137,6 +139,64 @@ hr{
     color: var(--wtekstnag);
     padding: 0.75rem;
     font-size: 0.75rem;
+}
+
+.canva_button {
+    border: 1px solid var(--wnaglowek);
+    background-color: var(--buttoncol);
+    color: var(--wtekst);
+    text-align: center;
+    font-size: 15px;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+}
+
+.canva_button:hover {
+    background-color: var(--hover_col);
+    border: 1px solid var(--buttoncol);
+    color: var(--wtekstnag);
+}
+
+.wykres_whole{
+    background-color: var(--kanbancol);
+    border-radius: 10px;
+    margin: 10px 10px 60px;
+    padding: 20px;
+    border: 1px solid var(--wnaglowek);
+}
+
+.wykres_whole h2{
+    color: var(--wtekstnag);
+    text-align: center;
+    font-size: 1.55rem;
+    margin-top: 0;
+}
+#opis_wykresu {
+    box-sizing: border-box;
+    padding-left: 13px;
+    padding-right: 13px;
+    text-align: left;
+    color: var(--wtekst);
+}
+
+#opis_wykresu p{
+    margin-bottom: 0;
+}
+
+#opis_wykresu ul{
+    padding-left: 1rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.2rem;
+}
+
+#wykres{
+    display: flex;
+    justify-content: center;
+}
+
+#wykres canvas{
+    border-radius: 5px;
+    border: 3px solid var(--buttoncol);
 }
 
 @media (prefers-color-scheme: dark){
@@ -185,6 +245,10 @@ hr{
         font-size: clamp(1rem, 2vw, 1.3rem);
     }
 
+    #opis_wykresu{
+        font-size: clamp(1rem, 2vw, 1.3rem);
+    }
+
     .add_task{
         margin-top: 0;
         display: flex;
@@ -207,6 +271,10 @@ hr{
         font-size: clamp(0.9rem, 2vw, 1.2rem);
     }
 
+    .canva_button{
+        font-size: clamp(0.8rem, 2vw, 1.2rem);
+    }
+
     hr{
         margin-bottom: 15px;
         width: 100%;
@@ -225,5 +293,11 @@ hr{
 
     .stopka{
         font-size: clamp(1rem, 2vw, 1.5rem);
+    }
+
+    .wykres_whole{
+        margin: 20px calc(clamp(0.2rem, 1vw, 20px) + 10px) 80px;
+        padding-left: clamp(0.2rem, 1vw, 20px);
+        padding-right: clamp(0.2rem, 1vw, 20px);
     }
 }

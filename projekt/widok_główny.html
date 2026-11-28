@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Widok główny - Projekt Zaliczeniowy</title>
     <link rel="stylesheet"  href="css/styl_widoko_głównego.css">
+    <script src="https://cdn.jsdelivr.net/npm/p5@2/lib/p5.min.js"></script>
     <meta name="description" content="Widok główny projektu zawierający kanban gier">
 </head>
 <body>
@@ -54,6 +55,24 @@
         </div>
     </div>
     </main>
+
+    <div class="wykres_whole">
+        <h2>Popularności gier na podstawie</h2>
+        <div id="wykres" role="img" aria-describedby="opis_wykresu"></div>
+        <div id="opis_wykresu">
+            <p>Wykres pozwala na porównywanie popularności najbardziej znanych
+                gier RPGMaker Horror na podstawie:</p>
+            <ul>
+                <li>Liczby graczy, którzy zakupili grę na Steam, </li>
+                <li>All-time peak graczy na Steam,</li>
+                <li>All-time peak widzów na Twitch,</li>
+                <li>Liczby recenzji na Steam.</li>
+            </ul>
+            <p>Dane pochodzą z <a href="https://steamdb.info/">SteamBD</a>.</p>
+        </div>
+    </div>
+    <script src="JavaScript/viz.js"></script>
+
 
     <footer id="stopka" class="stopka"> Projekt zaliczeniowy • Natalia W • 2026/27 </footer>
 </body>

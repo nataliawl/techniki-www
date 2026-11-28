@@ -39,7 +39,7 @@ function wykres(p) {
 
     p.setup = async function () {
         kontener = document.getElementById('wykres');
-        canva = p.createCanvas(kontener.clientWidth - 25, p.constrain((kontener.clientWidth - 25) * 0.45, 300, 650));
+        canva = p.createCanvas(kontener.clientWidth - 25, p.constrain((kontener.clientWidth - 25) * 0.45, 200, 600));
 
         dane = await p.loadJSON('https://nataliawl.github.io/techniki-www/projekt/json/dane.json')
 
@@ -114,7 +114,7 @@ function wykres(p) {
     };
 
     p.windowResized = function () {
-        p.resizeCanvas(kontener.clientWidth - 25, p.constrain((kontener.clientWidth - 25) * 0.45, 300, 650));
+        p.resizeCanvas(kontener.clientWidth - 25, p.constrain((kontener.clientWidth - 25) * 0.45, 200, 650));
         font_size = p.constrain(p.width * 0.015, 8, 20);
     };
 

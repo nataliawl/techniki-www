@@ -11,6 +11,12 @@ trzeba byłoby także pamiętać o disabled i klasie max. W takim przypadku
 trzeba byłoby to pamiętać aż w trzech miejscach, co rozpychałoby kod.
 
 ## Ćwiczenie 2
+### Pytanie
+Gdyby nazwa gry brzmiała <img src=x onerror=alert(1)>, co pokaże Twoja lista? Co by się stało przy li.innerHTML
+= el.nazwa? Sprawdź, dopisując taki obiekt do stanu.
+### Odpowiedź
+Po dodaniu tego obiektu do stanu jego nazwa wyświetlała się jako symbol zepsutego rozmiaru. 
+Natomiast do przypisania nazwy użyto li.textContent, to nazwa wyświetlała się normalnie.
 
 ## Ćwiczenie 3
 

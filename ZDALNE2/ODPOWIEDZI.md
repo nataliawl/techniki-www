@@ -1,0 +1,24 @@
+# Natalia Włódyka - Odpowiedzi
+
+## Ćwiczenie 1
+### Pytanie
+Po rozbiciu wpisz w konsoli stan. Co się dzieje i dlaczego (w 07 zmienne było widać)? Dlaczego widok.js sam
+importuje stan, zamiast skorzystać z importu w main.js?
+### Odpowiedź
+Po wpisaniu do konsoli stan pojawia się ReferenceError, 
+ponieważ zmienne modułu nie są globalne i przeglądarka ich nie widzi.
+
+widok.js sam importuje stan, ponieważ każdy moduł ma własny zasięg. 
+Oznacza to, że moduł sam musi importować to, co potrzebuje.
+
+## Ćwiczenie 2
+### Pytanie
+Zmień na chwilę adres na brak.json. Jaki status pokazuje Network? Czy bez warunku if (!odpowiedz.ok) fetch sam
+zgłosiłby błąd? Po co ten warunek?
+### Odpowiedź
+
+## Ćwiczenie 3
+Usuń na chwilę pierwsze render() w wczytaj(). Co widzi użytkownik w czasie opóźnienia? Skąd pochodzi treść
+komunikatu przy zepsute.json?
+### Pytanie
+### Odpowiedź

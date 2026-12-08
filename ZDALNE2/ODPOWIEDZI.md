@@ -18,8 +18,12 @@ zgłosiłby błąd? Po co ten warunek?
 ### Odpowiedź
 Po zmienieniu adresu na brak.json Network pokazuje status 404 (Not Found). Bez warunku fetch nie zgłasza nam błędu, 
 lecz pojawia się inny błąd: Uncaught SyntaxError. Warunek ten stosujemy, aby fetch jasno wskazywało gdzie pojawił się błąd.
+
 ## Ćwiczenie 3
+### Pytanie
 Usuń na chwilę pierwsze render() w wczytaj(). Co widzi użytkownik w czasie opóźnienia? Skąd pochodzi treść
 komunikatu przy zepsute.json?
-### Pytanie
 ### Odpowiedź
+Po usunięciu pierwszego render nie pojawia się komunikat o wczytywaniu danych. 
+W czasie opóźnienia użytkownik widzi uprzednio załadowany stan.
+Komunikat przy zepsute.json pochodzi od funkcji JSON.parse().

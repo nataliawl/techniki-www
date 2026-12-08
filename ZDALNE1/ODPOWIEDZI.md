@@ -19,5 +19,12 @@ Po dodaniu tego obiektu do stanu jego nazwa wyświetlała się jako symbol zepsu
 Natomiast do przypisania nazwy użyto li.textContent, to nazwa wyświetlała się normalnie.
 
 ## Ćwiczenie 3
+### Pytanie
+Co się dzieje po usunięciu e.preventDefault()? 
+Sprawdź i opisz. Dlaczego dodane gry znikają po odświeżeniu strony?
+### Odpowiedź
+Usunięcie  e.preventDefault() sprawia, że komunikat o błędzie znika natychmiastowo, 
+a poprawna gra zostaje dodana na liste tylko na krótką chwilę.
+Dodane gry znikają po odświeżeniu strony, ponieważ są one przechowywane jedynie w pamięci karty przeglądarki.
 
-## Ćwiczenie 4
+]

@@ -16,7 +16,8 @@ Oznacza to, że moduł sam musi importować to, co potrzebuje.
 Zmień na chwilę adres na brak.json. Jaki status pokazuje Network? Czy bez warunku if (!odpowiedz.ok) fetch sam
 zgłosiłby błąd? Po co ten warunek?
 ### Odpowiedź
-
+Po zmienieniu adresu na brak.json Network pokazuje status 404 (Not Found). Bez warunku fetch nie zgłasza nam błędu, 
+lecz pojawia się inny błąd: Uncaught SyntaxError. Warunek ten stosujemy, aby fetch jasno wskazywało gdzie pojawił się błąd.
 ## Ćwiczenie 3
 Usuń na chwilę pierwsze render() w wczytaj(). Co widzi użytkownik w czasie opóźnienia? Skąd pochodzi treść
 komunikatu przy zepsute.json?

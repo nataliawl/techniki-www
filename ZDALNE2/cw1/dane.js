@@ -1,4 +1,4 @@
-// ===== DANE → przeniesiesz do dane.js =====
+// ===== DANE → przeniesiesz do dane.json =====
 export const ksiazki = [
     { tytul: 'Solaris', autor: 'Stanisław Lem', rok: 1961, wypozyczenia: 14 },
     { tytul: 'Lalka', autor: 'Bolesław Prus', rok: 1890, wypozyczenia: 9 },
